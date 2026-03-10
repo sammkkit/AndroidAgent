@@ -1,1 +1,16 @@
+# Firebase config
+google-services.json
+app/google-services.json
+# Android Studio
+/local.properties
+
+# Keystore
+*.jks
+*.keystore
+
+# Build files
 /build
+/.gradle
+
+# macOS
+.DS_Store
